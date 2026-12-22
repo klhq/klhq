@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="210" viewBox="0 0 420 210" role="img" aria-label="Chroma Oracle: Paste a ball-sort puzzle, get the moves to solve it.">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4c1d95"/><stop offset="1" stop-color="#be185d"/></linearGradient></defs>
+  <rect width="420" height="210" rx="16" fill="url(#g)"/>
+  <text x="24" y="44" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Helvetica,Arial" font-size="24" font-weight="700" fill="#f8fafc">Chroma Oracle</text>
+  <text x="24" y="74" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Helvetica,Arial" font-size="14" fill="#e2e8f0">Paste a ball-sort puzzle,</text>
+  <text x="24" y="94" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Helvetica,Arial" font-size="14" fill="#e2e8f0">get the moves to solve it.</text>
+  <text x="24" y="186" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#cbd5e1">3k+ users / month</text>
+  <g transform="translate(250,100)" fill="none" stroke="#94a3b8" stroke-width="2.5">
+    <rect x="0" y="0" width="30" height="90" rx="15"/><rect x="48" y="0" width="30" height="90" rx="15"/><rect x="96" y="0" width="30" height="90" rx="15"/>
+  </g>
+  <g transform="translate(250,100)">
+    <circle cx="15" cy="74" r="11" fill="#f43f5e"/><circle cx="15" cy="51" r="11" fill="#f43f5e"/>
+    <circle cx="63" cy="74" r="11" fill="#facc15"/><circle cx="63" cy="51" r="11" fill="#facc15"/>
+    <circle cx="111" cy="74" r="11" fill="#2dd4bf"/><circle cx="111" cy="51" r="11" fill="#2dd4bf"/>
+    <circle r="11" fill="#2dd4bf" cx="15" cy="28">
+      <animate attributeName="cy" values="28;-12;-12;28;28" keyTimes="0;0.2;0.55;0.75;1" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="15;15;111;111;111" keyTimes="0;0.2;0.55;0.75;1" dur="4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>
